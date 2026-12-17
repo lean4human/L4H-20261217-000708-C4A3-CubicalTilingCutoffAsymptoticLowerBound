@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-000708-C4A3-CubicalTilingCutoffAsymptoticLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "4e121b87e1faa4139c3638e67b648ad496127404c0c2e7c3cc5d7c6c3fbc20e1",
+      "source": {
+        "revision": "8b1ccf4d52f073b4b20483c5449f0928c07e6b42",
+        "path": "README.md",
+        "sha256": "d522912a1a5494a7df42056e51d97ffac41b481f1bb84c76af677f2a7dcf6b60",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Problem 769, main statement, final question on the asymptotic lower bound. Er74b, Section II, printed page 199 (PDF page 3), opening definition of the cutoff.",
+        "prior_credit": "Erdős credits Hugo Hadwiger with the tiling problem and C. Meier with defining the cutoff. Thomas F. Bloom’s index gives the general asymptotic question. The cited Lean development gives a negative answer using upper bounds in odd dimensions."
+      },
+      "reading": {
+        "en": {
+          "statement": "Do there exist an absolute constant $A>0$ and an integer $N$ such that $c(n)\\ge A n^n$ for every integer $n\\ge\\max\\{2,N\\}$?",
+          "title": "An asymptotic lower bound for the cubical tiling cutoff (Erdős Problem 769)",
+          "value": "This asks whether one fixed positive factor gives a lower bound on the eventual tiling cutoff in all sufficiently large dimensions."
+        },
+        "zh": {
+          "statement": "是否存在绝对常数 $A>0$ 和整数 $N$，使每个整数 $n\\ge\\max\\{2,N\\}$ 都满足 $c(n)\\ge A n^n$？",
+          "title": "立方体剖分门槛的渐近下界（埃尔德什第 769 题）",
+          "value": "本题检验是否能用一个固定的正系数，为所有充分高维的立方体剖分门槛给出统一下界。"
+        }
+      }
+    }
+  }
 }
